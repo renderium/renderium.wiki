@@ -7,8 +7,26 @@
   - [`.spawn(renderer)`](#spawnrenderer)
   - [`.kill(renderer)`](#killrenderer)
   - [`#constructor(options)`](#constructoroptions)
-  - [`#addLayer(layer)`](#addLayerlayer)
-  - [`#removeLayer(layer)`](#removeLayerlayer)
+  - [`#addLayer(layer)`](#addlayerlayer)
+  - [`#removeLayer(layer)`](#removelayerlayer)
+- [`Renderium.CanvasLayer`](#renderiumcanvaslayer)
+  - [`#constructor(options)`](#constructoroptions)
+  - [`#addComponent(component)`](#addcomponentcomponent)
+  - [`#removeComponent(component)`](#removecomponentcomponent)
+  - [`#createGradient(options)`](#creategradientoptions)
+  - [`#drawArc(options)`](#drawarcoptions)
+  - [`#drawCircle(options)`](#drawcircleoptions)
+  - [`#drawImage(options)`](#drawimageoptions)
+  - [`#drawPolygon(options)`](#drawpolygonoptions)
+  - [`#drawPolyline(options)`](#drawpolylineoptions)
+  - [`#drawRect(options)`](#drawrectoptions)
+  - [`#drawText(options)`](#drawtextoptions)
+  - [`#measureText(options)`](#measuretextoptions)
+- [`Renderium.Component`](#renderiumcomponent)
+  - [`#plot(layer)`](#plotlayer)
+  - [`#draw(layer)`](#drawlayer)
+  - [`#shouldRedraw()`](#shouldredraw)
+
 
 ## `Renderium`
 
@@ -53,14 +71,14 @@ List of useful properties
 - `.height` - layer height
 - `.components` - list of added components
 
-### `#addComponent()`
+### `#addComponent(component)`
 
 **Throw errors:**
 
 - if component has already been added to layer
 - if component has not implemented [Component](#renderiumcomponent) interface
 
-### `#removeComponent()`
+### `#removeComponent(component)`
 
 ### `#createGradient(options)`
 
