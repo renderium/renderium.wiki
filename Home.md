@@ -12,7 +12,10 @@
 - [`Renderium.CanvasLayer`](#renderiumcanvaslayer)
   - [`#constructor(options)`](#constructoroptions)
   - [`#addComponent(component)`](#addcomponentcomponent)
+  - [`#addComponents(components)`](#addcomponentscomponents)
   - [`#removeComponent(component)`](#removecomponentcomponent)
+  - [`#removeComponents(components)`](#removecomponentscomponents)
+  - [`#clearComponents()`](#clearcomponents)
   - [`#createGradient(options)`](#creategradientoptions)
   - [`#drawArc(options)`](#drawarcoptions)
   - [`#drawCircle(options)`](#drawcircleoptions)
@@ -78,7 +81,13 @@ List of useful properties
 - if component has already been added to layer
 - if component has not implemented [Component](#renderiumcomponent) interface
 
+### `#addComponents(components)`
+
 ### `#removeComponent(component)`
+
+### `#removeComponents(components)`
+
+### `#clearComponents()`
 
 ### `#createGradient(options)`
 
